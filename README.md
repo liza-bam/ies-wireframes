@@ -1,6 +1,6 @@
 # IES wireframes · Accounting staff
 
-Live: https://liza-bam.github.io/ies-wireframes/
+Live: https://sandy.tayts.com/intuit/wireframes/ (published from `site/intuit/wireframes` in the portfolio repo)
 
 Interactive wireframes of the accounting staff screens in Intuit Enterprise Suite: Feed, Bank, Bills, Invoices, Reconcile and Intercompany, with the Actions and Agent panels and every pop-up from the "Accounting staff · all her screens" board.
 
